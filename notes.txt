@@ -1,0 +1,6 @@
+
+// how to run?
+
+open 2 terminals.
+1. go to frontend/ npm run dev
+2. go to backend/ npm run dev
